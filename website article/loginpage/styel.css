@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(224, 224, 224);
+    font-family: sans-serif;
+}
+
+.conten-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-login {
+    position: relative;
+    margin-top: 100px;
+    width: 30%;
+    height: auto;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px;
+    border-radius: 10px;
+    border: rgb(125, 148, 198) 1px solid;
+    box-shadow: 0px 0px 40px 10px rgb(153, 192, 196);
+
+}
+
+form{
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+    flex-direction: column;
+    color: rgb(38, 38, 142);
+}
+
+
+.input > input{
+    width: 200px;
+    height: 35px;
+    border-radius: 5px;
+    background-color: rgba(187, 225, 225, 0.489);
+    border: rgb(2, 61, 188) 1px solid;
+    color: blue;
+    padding: 10px;
+}
+
+#buttonLogin {
+    color: white;
+    background-color: #5252ed;
+    width: 80px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+}
+
+#buttonLogin > a{
+    color: white;
+    text-decoration: none;
+}
+
+#buttonLogin:hover{
+    background-color: #8d8df1;
+}
+
+
+
+.close > a {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: black;
+    text-decoration: none;
+    position: absolute;
+}
+
+.close > a:hover{
+    color: gray;
+}

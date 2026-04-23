@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SekedarInfo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+</head>
+<body>
+    <!-- navbar -->
+     <nav class="navbar-container">
+        <div class="navbar-left">
+            <div class="logo">
+                <img src="s-Photoroom.png" width="50px">
+                <div class="textlogo">
+                <h1 class="sekedar" >Sekedar</h1>
+                <h1 class="informasi">Informasi</h1>
+                </div>
+            </div>
+            <ul>
+                <li>
+                    <a href="/index.html">Beranda</a>
+                    <i class="fa-solid fa-house"></i>
+                </li>
+                <li>
+                    <a href="/berita/index.html">Berita</a>
+                    <i class="fa-solid fa-microphone-lines"></i>
+                </li>
+                <li>
+                    <a href="/article/index.html">Artikel</a>
+                    <i class="fa-solid fa-newspaper"></i>
+                </li>
+                <li>
+                    <a href="#index.html">Olahraga</a>
+                    <i class="fa-regular fa-futbol"></i>
+                </li>
+            </ul>
+            <div class="log-in">
+                <h5>sign up</h5>
+                <h5><a href="/loginpage/index.html">log-in</a></h5>
+            </div>
+        </div>
+            <div class="navbar-top">
+            <div class="search">
+                <form action="">
+                    <label for="search"></label>
+                    <input type="text" id="search" placeholder="search">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>
+        </div>
+     </nav>
+    <!-- navbarend -->
+    <!-- content -->
+     <div class="conten-container">
+        <div class="first-container">
+            <div class="left-container">
+                <video autoplay muted loop src="olahraga.mp4" class="vidio" width="750px">
+                </video>
+                <div class="overlay">
+                    <h1>Olahraga</h1>
+                    <h2>“No pain, no gain.”</h2>
+                    <p>Halaman Berita Olahraga menyajikan informasi terbaru dan terpercaya seputar dunia olahraga, mulai dari sepak bola, basket, hingga berbagai cabang olahraga lainnya. Dapatkan update pertandingan, hasil skor, transfer pemain, serta kisah inspiratif dari para atlet dunia dalam satu tempat yang mudah diakses.</p>
+                </div>
+            </div>
+            <div class="right-container">
+                <h1>Jadwal Premier League</h1>
+                <div class="jadwal-card" id="jadwal-card">
+                </div>
+            </div>
+        </div>
+
+        <div class="second-container">
+                <div class="left-second">
+                    <h2 class="p">Klasemen Premier League</h2>
+                        <div class="klasemen-cards" id="klasemen-cards">
+                        </div>
+                </div>
+                <div class="right-second">
+                    <img src="CHAMPIONS-LEAGUE.jpg" alt="" width="480px">
+                </div>
+                
+            </div>
+        <div class="third-container">
+            <div class="sport-news" id="sport-news">
+                
+            </div>
+        </div>
+     </div>
+    <!-- end conten -->
+
+    <script src="script.js"></script>
+</body>
+</html>
